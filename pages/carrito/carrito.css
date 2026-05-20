@@ -1,0 +1,156 @@
+/* --- Estilos generales --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-optical-sizing: auto;
+    background-color: #161616;
+}
+
+ul {
+    padding: 0px;
+}
+
+li {
+    list-style: none;
+}
+
+/* --- Estilos Header (encabezado) --- */
+header {
+    display: flex;
+    background-color: #fff;
+    padding: 10px 20px;
+    box-shadow: 0 2px 5px #0000001a;
+    background-color: black;
+}
+
+#icono-principal {
+    width: 55px;
+    height: 55px;
+}
+
+#titulo-principal {
+    color: white;
+    font-size: 28px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 10px;
+    margin-left: 15px;
+    margin-right: 15px;
+}
+
+#listado-opciones {
+    display: flex;
+    align-items: center;
+    height: 55px;
+    padding-top: 15px;
+}
+
+a {
+    margin-left: 15px;
+    margin-right: 15px;
+    text-decoration: none;
+    color: white;
+    font-size: 17px;
+}
+
+a:hover {
+    color: gray;
+}
+ 
+/* --- Estilos Main (contenido) --- */
+main
+{
+    text-align: center;
+    padding: 25px;
+    min-height: calc(100vh - 150px);
+}
+
+#contenedor-tabla
+{
+    display: flex;
+    justify-content: center;
+}
+
+#tabla-carrito {
+    width: 80%;
+    border-collapse: collapse;
+    overflow: hidden;
+}
+
+.celda-header-tabla-carrito
+{
+    background-color: gray;
+    padding: 15px;
+    color: white;
+    font-weight: bold;
+}
+
+tr {
+    padding: 4px;
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+
+td, th {
+    padding: 12px;
+    border: 1px solid #333;
+}
+
+tbody tr:hover {
+    background-color: #222;
+}
+
+.contenedor-valor-final {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn-limpiar-carrito {
+    padding: 10px 20px;
+    background-color: #dc3545;
+    border-radius: 8px;
+    width: 200px;
+    border: none;
+    color: white;
+    cursor: pointer;
+    margin-top: 20px;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+.btn-limpiar-carrito:hover {
+    background-color: #c82333;
+}
+
+
+#valor-final
+{
+    background-color: #000000;    
+    color: white;
+    border-radius: 16px;
+    padding: 15px;
+    margin-top: 20px;
+    display: inline-block;
+    width: 90%;
+    font-size: 24px;
+}
+
+footer {
+    background-color: #000000;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    font-size: 13px;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
